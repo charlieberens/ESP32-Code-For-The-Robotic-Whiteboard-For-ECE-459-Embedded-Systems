@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "l298n_2m.h": "c",
+        "ledc.h": "c"
+    }
+}
